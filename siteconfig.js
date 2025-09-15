@@ -22,6 +22,8 @@ export const site = {
     "fr-M": { id: "fr-FR-Standard-B" },
     "de-F": { id: "de-DE-Standard-G" },
     "de-M": { id: "de-DE-Standard-H" },
+    "vi-F": { id: "vi-VN-Standard-A" },
+    "vi-M": { id: "vi-VN-Standard-B" },
   },
 
   // ElevenLab voices
@@ -48,6 +50,8 @@ export const site = {
     "fr-Lucien": { lang: "fr-FR", id: "fr-FR-LucienMultilingualNeural" },
     "de-Seraphina": { lang: "de-DE", id: "de-DE-SeraphinaMultilingualNeural" },
     "de-Florian": { lang: "de-DE", id: "de-DE-FlorianMultilingualNeural" },
+    "vi-HoaiMy": { lang: "vi-VN", id: "vi-VN-HoaiMyNeural" },
+    "vi-NamMinh": { lang: "vi-VN", id: "vi-VN-NamMinhNeural" },
   },
 
   // Preset views
